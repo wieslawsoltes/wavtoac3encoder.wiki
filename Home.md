@@ -1,1 +1,1 @@
-Welcome to the wavtoac3encoder wiki!
+WAV to AC3 Encoder an audio encoder which generates compressed audio streams based on [ATSC A/52 specification](https://en.wikipedia.org/wiki/Dolby_Digital).
