@@ -14,7 +14,6 @@
 | Ctrl+Shift+C      | Save Configuration On Exit    |
 | F7                | Load Configuration            |
 | F8                | Save Configuration            |
-| Ctrl+F1           | Command-Line Help             |
 | Ctrl+Shift+W      | Website                       |
 | Ctrl+Shift+A      | About                         |
 
