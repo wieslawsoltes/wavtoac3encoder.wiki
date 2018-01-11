@@ -1,0 +1,27 @@
+* [Home](https://github.com/wieslawsoltes/wavtoac3encoder/wiki)
+* About
+	 - [About](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/About)
+	 - [Features](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Features)
+	 - [Screenshots](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Screenshots)
+	 - [License](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/License)
+* General
+	 - [Support](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Support)
+	 - [Download](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Download)
+	 - [System-requirements](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/System-requirements)
+	 - [CI-Builds](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/CI-Builds)
+	 - [Mirrors](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Mirrors)
+* Help
+	 - [Keyboard-Shortcuts](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Keyboard-Shortcuts)
+	 - [Configuration](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Configuration)
+	 - [Translations](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Translations)
+	 - [Troubleshooting](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Troubleshooting)
+	 - [AviSynth](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/AviSynth-Support)
+* Aften
+	 - [Aften](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Aften)
+	 - [Help](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Aften-help)
+	 - [Long Help](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Aften-long-help)
+* Development
+	 - [Sources](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Sources)
+	 - [Build](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Build)
+	 - [Badges](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Badges)
+	 - [Changelog](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Changelog)
