@@ -7,6 +7,8 @@
 * General
 	 - [Support](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Support)
 	 - [Download](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Download)
+	 - [Changelog](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Changelog)
+	 - [Previous versions](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Previous-Versions)
 	 - [System requirements](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/System-requirements)
 	 - [CI Builds](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/CI-Builds)
 	 - [Mirrors](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Mirrors)
@@ -24,4 +26,3 @@
 	 - [Sources](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Sources)
 	 - [Build](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Build)
 	 - [Badges](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Badges)
-	 - [Changelog](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Changelog)
