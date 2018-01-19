@@ -7,9 +7,9 @@ WAV to AC3 Encoder an audio encoder which generates compressed audio streams bas
 	 - [Screenshots](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Screenshots)
 	 - [License](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/License)
 * General
-	 - [Support](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Support)
 	 - [Download](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Download)
 	 - [Changelog](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Changelog)
+	 - [Support](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Support)
 	 - [Previous versions](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Previous-Versions)
 	 - [System requirements](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/System-requirements)
 	 - [CI Builds](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/CI-Builds)
