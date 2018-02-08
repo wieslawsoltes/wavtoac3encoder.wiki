@@ -1,3 +1,7 @@
+### Version 7.1
+
+- Use std::wstring instead of CString.
+
 ### Version 7.0:
 
 - Added default configuration files to installer version.
