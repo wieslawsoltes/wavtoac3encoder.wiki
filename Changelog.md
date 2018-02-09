@@ -1,6 +1,7 @@
 ### Version 7.1
 
 - Use std::wstring instead of CString.
+- Added separate core project.
 
 ### Version 7.0:
 
