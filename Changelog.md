@@ -1,5 +1,11 @@
 ### Version 7.1
 
+- Removed global config state.
+- Added default strings map.
+- Refactored configuration data structures.
+
+### Version 7.1
+
 - Use std::wstring instead of CString.
 - Added separate core project.
 
