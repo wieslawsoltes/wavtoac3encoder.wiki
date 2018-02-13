@@ -1,4 +1,4 @@
-### Version 7.1
+### Version 7.2
 
 - Removed global config state.
 - Added default strings map.
