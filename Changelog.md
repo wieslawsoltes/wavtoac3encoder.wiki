@@ -3,6 +3,10 @@
 - Removed global config state.
 - Added default strings map.
 - Refactored configuration data structures.
+- Use std::thread for worker thread.
+- Removed default config files.
+- Add default language on startup.
+- Add default engines on startup.
 
 ### Version 7.1
 
