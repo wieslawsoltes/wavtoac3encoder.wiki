@@ -9,6 +9,8 @@
 - Add default engines on startup.
 - Changed engines file format.
 - Removed engines config from preset.
+- Save only non default preset options.
+- Added new presets.
 
 ### Version 7.1
 
