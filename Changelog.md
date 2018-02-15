@@ -1,4 +1,4 @@
-### Version 7.2
+### Version 8.0
 
 - Removed global config state.
 - Added default strings map.
@@ -7,6 +7,8 @@
 - Removed default config files.
 - Add default language on startup.
 - Add default engines on startup.
+- Changed engines file format.
+- Removed engines config from preset.
 
 ### Version 7.1
 
