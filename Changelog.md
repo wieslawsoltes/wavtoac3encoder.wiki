@@ -11,6 +11,7 @@
 - Removed engines config from preset.
 - Save only non default preset options.
 - Added new presets.
+- Added logging support.
 
 ### Version 7.1
 
