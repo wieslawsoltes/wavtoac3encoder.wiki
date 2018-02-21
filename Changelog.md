@@ -1,17 +1,18 @@
 ### Version 8.0
 
+- Added virtual files list support.
+- Added new presets.
+- Added logging support.
+- Removed default config files.
+- Add default language on startup.
+- Add default engines on startup.
+- Save only non default preset options.
 - Removed global config state.
 - Added default strings map.
 - Refactored configuration data structures.
 - Use std::thread for worker thread.
-- Removed default config files.
-- Add default language on startup.
-- Add default engines on startup.
 - Changed engines file format.
 - Removed engines config from preset.
-- Save only non default preset options.
-- Added new presets.
-- Added logging support.
 
 ### Version 7.1
 
