@@ -1,5 +1,6 @@
 ### Version 8.0
 
+- Added command-line version.
 - Added virtual files list support.
 - Added new presets.
 - Added logging support.
