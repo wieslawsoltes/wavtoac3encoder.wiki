@@ -14,6 +14,12 @@ options:
 
 Examples:
 ```
+EncWAVtoAC3.CLI --help
+```
+```
+EncWAVtoAC3.CLI --files EncWAVtoAC3.files
+```
+```
 EncWAVtoAC3.CLI --presets EncWAVtoAC3.presets --preset 0 --engines EncWAVtoAC3.engines --engine 0 --files EncWAVtoAC3.files --output "C:\Temp"
 ```
 ```
