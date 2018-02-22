@@ -11,3 +11,8 @@ options:
 --output,-o <path|file.ac3>         Output path or output file name.
 --help,-h                           Show command-line help.
 ```
+
+Examples:
+```
+EncWAVtoAC3.CLI --presets EncWAVtoAC3.presets --preset 0 --engines EncWAVtoAC3.engines --engine 0 --files EncWAVtoAC3.files --output "C:\Temp"
+```
