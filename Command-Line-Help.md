@@ -1,0 +1,13 @@
+```
+EncWAVtoAC3.CLI [options]
+options:
+--presets <input.presets>           Input presets file.
+--preset,-p <index>                 Set current preset, default: 0.
+--engines <input.engines>           Input engines file.
+--engine,-e <index>                 Set current engine, default: 0.
+--files <input.files|input.mux>     Input files or mux file.
+--mono,-m                           Set multi-mono input files flag.
+--input,-i <filename,...>           Input file names (one or more).
+--output,-o <path|file.ac3>         Output path or output file name.
+--help,-h                           Show command-line help.
+```
