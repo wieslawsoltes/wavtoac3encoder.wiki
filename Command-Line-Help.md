@@ -16,3 +16,6 @@ Examples:
 ```
 EncWAVtoAC3.CLI --presets EncWAVtoAC3.presets --preset 0 --engines EncWAVtoAC3.engines --engine 0 --files EncWAVtoAC3.files --output "C:\Temp"
 ```
+```
+EncWAVtoAC3.CLI --mono --input 1.wav 2.wav 3.wav 4.wav 5.wav 6.wav --output file.ac3
+```
