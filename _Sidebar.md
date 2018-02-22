@@ -18,6 +18,7 @@
 	 - [Translations](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Translations)
 	 - [Troubleshooting](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Troubleshooting)
 	 - [AviSynth](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/AviSynth-Support)
+	 - [Command Line](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Command-Line-Help)
 * Aften
 	 - [Aften](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Aften)
 	 - [Usage](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Aften-help)
