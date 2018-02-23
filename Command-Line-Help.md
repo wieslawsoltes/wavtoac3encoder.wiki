@@ -44,3 +44,13 @@ EncWAVtoAC3.CLI -i *.wav -o "C:\Temp"
 ```
 EncWAVtoAC3.CLI -i "C:\Temp\*.wav" -o "C:\Temp\Encoded"
 ```
+
+Using wildcard in *.files:
+`input.files`:
+```
+C:\Temp1\*.wav
+C:\Temp1\*.wav
+```
+```
+EncWAVtoAC3.CLI --files input.files
+```
