@@ -28,3 +28,6 @@ EncWAVtoAC3.CLI --mono --input 1.wav 2.wav 3.wav 4.wav 5.wav 6.wav --output file
 ```
 EncWAVtoAC3.CLI -i file.wav -o "C:\Temp"
 ```
+```
+EncWAVtoAC3.CLI -i *.wav -o "C:\Temp"
+```
