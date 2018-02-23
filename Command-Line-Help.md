@@ -60,7 +60,7 @@ EncWAVtoAC3.CLI --engines custom.engines --engine 0 --files EncWAVtoAC3.files --
 
 * Load custom presets and engines:
 ```
-EncWAVtoAC3.CLI --presets custom..presets --preset 0 --engines custom..engines --engine 0 --files EncWAVtoAC3.files --output "C:\Temp"
+EncWAVtoAC3.CLI --presets custom.presets --preset 0 --engines custom.engines --engine 0 --files EncWAVtoAC3.files --output "C:\Temp"
 ```
 
 * Use file path wildcards:
