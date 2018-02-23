@@ -99,7 +99,7 @@ EncWAVtoAC3.CLI -i "C:\Temp\*.wav" -o "C:\Temp\Encoded"
 `input.files`
 ```
 C:\Temp1\*.wav
-C:\Temp1\*.wav
+C:\Temp2\*.wav
 ```
 
 ```
