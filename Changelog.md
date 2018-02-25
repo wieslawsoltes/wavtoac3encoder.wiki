@@ -2,6 +2,7 @@
 
 - Added command-line version.
 - Added virtual files list support.
+- Added support for file wildcard.
 - Added new presets.
 - Added logging support.
 - Removed default config files.
