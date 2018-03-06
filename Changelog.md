@@ -5,6 +5,7 @@
 - Added support for file wildcard.
 - Added new presets.
 - Added logging support.
+- Reduced the size of an executable.
 - Removed default config files.
 - Add default language on startup.
 - Add default engines on startup.
