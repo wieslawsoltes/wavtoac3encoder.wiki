@@ -5,3 +5,4 @@
 | 6.0       | 2017-12-15   | [![Github Releases (by Release)](https://img.shields.io/github/downloads/wieslawsoltes/wavtoac3encoder/6.0/total.svg)](https://github.com/wieslawsoltes/wavtoac3encoder/releases/tag/6.0)          |
 | 7.0       | 2017-12-24   | [![Github Releases (by Release)](https://img.shields.io/github/downloads/wieslawsoltes/wavtoac3encoder/7.0/total.svg)](https://github.com/wieslawsoltes/wavtoac3encoder/releases/tag/7.0)          |
 | 7.1       | 2018-02-09   | [![Github Releases (by Release)](https://img.shields.io/github/downloads/wieslawsoltes/wavtoac3encoder/7.1/total.svg)](https://github.com/wieslawsoltes/wavtoac3encoder/releases/tag/7.1)          |
+| 8.0       | 2018-03-13   | [![Github Releases (by Release)](https://img.shields.io/github/downloads/wieslawsoltes/wavtoac3encoder/8.0/total.svg)](https://github.com/wieslawsoltes/wavtoac3encoder/releases/tag/8.0)          |
