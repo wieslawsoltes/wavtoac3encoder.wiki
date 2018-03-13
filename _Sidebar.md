@@ -4,6 +4,7 @@
 	 - [Features](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Features)
 	 - [Screenshots](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Screenshots)
 	 - [License](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/License)
+	 - [Links](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Links)
 * General
 	 - [Download](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Download)
 	 - [Changelog](https://github.com/wieslawsoltes/wavtoac3encoder/wiki/Changelog)
